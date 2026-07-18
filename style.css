@@ -1,0 +1,11 @@
+.caixaTexto{font-size:40px; font-style: initial;
+color: blueviolet;
+padding-left: 32px;
+border: 20px solid rgb(255, 0, 170)
+;}
+.botao{font-style: normal;font-size:40px;border: 20px solid rgb(59, 25, 92); color: blueviolet;}
+.vermelho{background-color: rgb(245, 18, 67);}
+.azul{background-color: rgb(101, 148, 235);}
+.amarelo{background-color: yellow;}
+.verde{background-color: rgb(86, 236, 86);}
+.rosa{background-color: rgb(179, 32, 154);}
